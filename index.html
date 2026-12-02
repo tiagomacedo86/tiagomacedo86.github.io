@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Macedo Labs — jogos para Android</title>
+<meta name="description" content="Macedo Labs, estúdio independente de jogos para Android. Criadores do Pixel Parade.">
+<link rel="icon" href="/pixel-parade/icone.png">
+<style>
+  :root { --bg:#0b0926; --panel:#15123a; --line:#2a2660; --text:#e9ecff; --muted:#aab0d8; --cyan:#26e7ff; --yellow:#ffd400; }
+  * { box-sizing:border-box; }
+  body { margin:0; color:var(--text); font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; min-height:100vh;
+    background:
+      radial-gradient(900px 520px at 0% -10%, rgba(91,43,214,.38), transparent 70%),
+      radial-gradient(760px 480px at 110% 5%, rgba(30,95,216,.26), transparent 70%),
+      radial-gradient(700px 500px at 60% 110%, rgba(214,43,143,.18), transparent 70%),
+      var(--bg); }
+  main { max-width:860px; margin:0 auto; padding:70px 22px 50px; }
+  .logo { display:grid; grid-template-columns:repeat(6, 16px); gap:5px; margin-bottom:26px; }
+  .logo span { width:16px; height:16px; border-radius:4px; }
+  h1 { font-size:48px; line-height:1.05; margin:0 0 10px; letter-spacing:-.6px; }
+  .lead { color:var(--muted); font-size:20px; margin:0 0 44px; }
+  .card { display:flex; gap:20px; align-items:center; padding:22px; border-radius:22px; background:var(--panel); border:1px solid var(--line); text-decoration:none; color:var(--text); transition:transform .15s, border-color .15s; }
+  .card:hover { transform:translateY(-2px); border-color:rgba(38,231,255,.5); }
+  .card img { width:84px; height:84px; border-radius:20px; flex:none; }
+  .card h2 { margin:0; font-size:24px; }
+  .card p { margin:4px 0 0; color:var(--muted); }
+  .badge { display:inline-block; margin-top:8px; padding:3px 11px; border-radius:999px; background:rgba(255,212,0,.12); color:var(--yellow); border:1px solid rgba(255,212,0,.35); font-weight:700; font-size:13px; }
+  .contact { margin-top:46px; color:var(--muted); }
+  a { color:var(--cyan); }
+  footer { max-width:860px; margin:0 auto; padding:0 22px 40px; color:var(--muted); font-size:15px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="logo" aria-hidden="true">
+    <span style="background:#ff3d7f"></span><span style="background:#ffd400"></span><span style="background:#26e7ff"></span><span style="background:#39ff88"></span><span style="background:#a066ff"></span><span style="background:#ff8c1a"></span>
+  </div>
+  <h1>Macedo Labs</h1>
+  <p class="lead">Estúdio independente de jogos para Android.</p>
+
+  <a class="card" href="/pixel-parade/">
+    <img src="/pixel-parade/icone.png" alt="Ícone do Pixel Parade">
+    <div>
+      <h2>Pixel Parade</h2>
+      <p>Puzzle espacial de cores: lance naves e desmonte imagens do espaço, pixel por pixel.</p>
+      <span class="badge">Em breve na Google Play</span>
+    </div>
+  </a>
+
+  <p class="contact">Contato: <a href="mailto:tiago.macedo86@gmail.com">tiago.macedo86@gmail.com</a> · <a href="/pixel-parade/privacidade/">Política de privacidade do Pixel Parade</a></p>
+</main>
+<footer>© 2026 Macedo Labs</footer>
+</body>
+</html>

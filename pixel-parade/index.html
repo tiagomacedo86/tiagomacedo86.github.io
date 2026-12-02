@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pixel Parade — Puzzle espacial de cores</title>
+<meta name="description" content="Pixel Parade: lance naves coloridas e desmonte imagens do espaço, pixel por pixel. Um jogo da Macedo Labs para Android.">
+<link rel="icon" href="/pixel-parade/icone.png">
+<style>
+  :root { --bg:#0b0926; --panel:#15123a; --line:#2a2660; --text:#e9ecff; --muted:#aab0d8; --cyan:#26e7ff; --yellow:#ffd400; }
+  * { box-sizing:border-box; }
+  body { margin:0; color:var(--text); font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    background:
+      radial-gradient(900px 520px at 0% -10%, rgba(91,43,214,.38), transparent 70%),
+      radial-gradient(760px 480px at 110% 5%, rgba(30,95,216,.26), transparent 70%),
+      radial-gradient(700px 500px at 60% 110%, rgba(214,43,143,.18), transparent 70%),
+      var(--bg); }
+  header { border-bottom:1px solid var(--line); }
+  .bar { max-width:980px; margin:0 auto; padding:14px 22px; display:flex; align-items:center; gap:12px; }
+  .bar a { color:var(--text); text-decoration:none; font-weight:800; }
+  main { max-width:980px; margin:0 auto; padding:40px 22px 60px; }
+  .hero { display:flex; gap:22px; align-items:center; flex-wrap:wrap; }
+  .hero img { width:112px; height:112px; border-radius:26px; box-shadow:0 0 0 3px rgba(38,231,255,.35), 0 18px 40px rgba(0,0,0,.5); }
+  h1 { font-size:44px; line-height:1.05; margin:0; letter-spacing:-.5px; }
+  .tag { color:var(--cyan); font-weight:700; margin:6px 0 0; font-size:19px; }
+  .badge { display:inline-block; margin-top:14px; padding:6px 14px; border-radius:999px; background:rgba(255,212,0,.12); color:var(--yellow); border:1px solid rgba(255,212,0,.35); font-weight:700; font-size:15px; }
+  .lead { font-size:19px; max-width:680px; margin:30px 0 8px; }
+  .shots { display:grid; grid-template-columns:repeat(3, 1fr); gap:16px; margin:30px 0 10px; }
+  .shots img { width:100%; height:auto; border-radius:18px; border:1px solid var(--line); box-shadow:0 18px 40px rgba(0,0,0,.45); }
+  h2 { font-size:22px; margin:40px 0 8px; }
+  ul { padding-left:22px; }
+  li { margin:5px 0; }
+  a { color:var(--cyan); }
+  .links { display:flex; gap:18px; flex-wrap:wrap; margin-top:10px; }
+  footer { max-width:980px; margin:0 auto; padding:0 22px 40px; color:var(--muted); font-size:15px; }
+  @media (max-width:640px) {
+    h1 { font-size:36px; }
+    .shots { grid-template-columns:1fr 1fr; }
+    .shots img:nth-child(3) { display:none; }
+  }
+</style>
+</head>
+<body>
+<header><div class="bar"><a href="/">Macedo Labs</a></div></header>
+<main>
+  <div class="hero">
+    <img src="/pixel-parade/icone.png" alt="Ícone do Pixel Parade">
+    <div>
+      <h1>Pixel Parade</h1>
+      <p class="tag">Puzzle espacial de cores</p>
+      <span class="badge">Em breve na Google Play</span>
+    </div>
+  </div>
+
+  <p class="lead">Lance naves coloridas e desmonte imagens do espaço, pixel por pixel. Cada nave só atira na sua cor e tem energia limitada. Se as docas lotarem, você perde a fase.</p>
+
+  <div class="shots">
+    <img src="/pixel-parade/tela1.jpg" alt="Naves desmontando um planeta arco-íris" loading="lazy">
+    <img src="/pixel-parade/tela2.jpg" alt="Cada nave atira só na sua cor" loading="lazy">
+    <img src="/pixel-parade/tela3.jpg" alt="O buraco negro sugando pixels" loading="lazy">
+  </div>
+
+  <h2>Destaques</h2>
+  <ul>
+    <li>40 fases em dois setores do espaço, com fases difíceis e fases chefe.</li>
+    <li>Asteroides que aguentam 3 tiros de qualquer cor.</li>
+    <li>Reforços: o Buraco negro e a Doca extra.</li>
+    <li>Cristais a cada vitória e botão 2x para acelerar.</li>
+  </ul>
+
+  <h2>Privacidade e contato</h2>
+  <div class="links">
+    <a href="/pixel-parade/privacidade/">Política de privacidade</a>
+    <a href="/pixel-parade/privacy/">Privacy policy (English)</a>
+    <a href="mailto:tiago.macedo86@gmail.com">tiago.macedo86@gmail.com</a>
+  </div>
+</main>
+<footer>© 2026 Macedo Labs</footer>
+</body>
+</html>
